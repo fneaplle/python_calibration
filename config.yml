@@ -1,0 +1,10 @@
+Dataset:
+  Path: /root/Project/dataset/posodface/yolov8n_detect_320x128_calibration.txt
+  Image_dir: /root/Project/dataset/posodface/images
+
+Normalization:
+  net_scale_factor: 0.0039215697906911373 # 1/255
+  offsets: [0.,0.,0.]
+  # offsets: [123.675,116.28,103.53] # RGB
+  
+
